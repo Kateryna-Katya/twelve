@@ -1,7 +1,3 @@
-/**
- * Omnix-Deckz AI Blog Engine
- * Vanilla JS Implementation
- */
 
 document.addEventListener('DOMContentLoaded', () => {
     // 1. Инициализация иконок Lucide

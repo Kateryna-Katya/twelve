@@ -2,15 +2,15 @@
 :root {
     --primary: #6d28d9;
     /* Фиолетовый */
-    --primary-dark: #4c1d95;
-    --accent: #92400e;
+    --primary-dark: #6e6746;
+    --accent: #e2a884;
     /* Коричневый */
-    --accent-dark: #451a03;
-    --bg: #fafaf9;
+    --accent-dark: #725443;
+    --bg: #eeeecf;
     /* Теплый белый */
     --text: #1c1917;
-    --text-light: #57534e;
-    --white: #ffffff;
+    --text-light: #635442;
+    --white: #b6b6b6;
     --transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
 }
 
